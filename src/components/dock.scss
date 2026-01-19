@@ -1,0 +1,71 @@
+$dock-col: rgba(255, 255, 255, 0.162);
+$orange: #ff9a02;
+$violet: #6f00ff;
+$light-vio: #baaeff;
+$green: #00d95f;
+$blue: #2196f3;
+$purple: #6e00ff;
+$pink: #c822eb;
+$red: #ff1d5d;
+
+.dock {
+  display: flex;
+  gap: 0.9rem;
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: $dock-col;
+  backdrop-filter: blur(12px);
+  padding: 0.7rem;
+  border-radius: 1rem;
+
+  -webkit-backdrop-filter: blur(5px);
+
+  .icon {
+    padding: 0.65rem;
+    border-radius: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+
+    i {
+      font-size: 1.5rem;
+    }
+
+    &:hover {
+      transform: scale(1.25) translateY(-20%);
+    }
+    &:hover + .icon,
+    &:has(+ .icon:hover) {
+      transform: scale(1.1) translateY(-10%);
+    }
+  }
+
+  .github,
+  .cli {
+    background-color: black;
+  }
+  .note {
+    background-color: $orange;
+  }
+  .calendar {
+    background-color: $violet;
+    color: $light-vio;
+  }
+  .spotify {
+    background-color: $green;
+  }
+  .mail {
+    background-color: $blue;
+  }
+  .link {
+    background: linear-gradient(135deg, $purple, $pink);
+  }
+  .pdf {
+    background-color: $red;
+  }
+}
