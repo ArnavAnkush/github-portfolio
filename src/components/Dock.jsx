@@ -5,28 +5,37 @@ const Dock = () => {
   return (
     <footer className="dock">
       <div className="icon github">
-        <i class="ri-github-fill"></i>
+        <i className="ri-github-fill"></i>
+        <span className="tooltip">Projects</span>
       </div>
+
       <div className="icon note">
-        <i class="ri-sticky-note-fill"></i>
+        <i className="ri-sticky-note-fill"></i>
+        <span className="tooltip">Notes</span>
       </div>
       <div className="icon pdf">
-        <i class="ri-file-pdf-2-line"></i>
+        <i className="ri-file-pdf-2-line"></i>
+        <span className="tooltip">Resume</span>
       </div>
       <div className="icon calendar">
-        <i class="ri-calendar-fill"></i>
+        <i className="ri-calendar-fill"></i>
+        <span className="tooltip">Projects</span>
       </div>
       <div className="icon spotify">
-        <i class="ri-spotify-fill"></i>
+        <i className="ri-spotify-fill"></i>
+        <span className="tooltip">My Music</span>
       </div>
       <div className="icon mail">
-        <i class="ri-mail-fill"></i>
+        <i className="ri-mail-fill"></i>
+        <span className="tooltip">Mail</span>
       </div>
       <div className="icon link">
-        <i class="ri-links-fill"></i>
+        <i className="ri-links-fill"></i>
+        <span className="tooltip">Contacts</span>
       </div>
       <div className="icon cli">
-        <i class="ri-terminal-fill"></i>
+        <i className="ri-terminal-fill"></i>
+        <span className="tooltip">Skills</span>
       </div>
     </footer>
   );

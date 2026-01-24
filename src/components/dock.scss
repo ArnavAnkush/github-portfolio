@@ -19,6 +19,7 @@ $red: #ff1d5d;
   backdrop-filter: blur(12px);
   padding: 0.7rem;
   border-radius: 1rem;
+  cursor: pointer;
 
   -webkit-backdrop-filter: blur(5px);
 
@@ -37,7 +38,7 @@ $red: #ff1d5d;
     }
 
     &:hover {
-      transform: scale(1.25) translateY(-20%);
+      transform: scale(1.25) translateY(-25%);
     }
     &:hover + .icon,
     &:has(+ .icon:hover) {
@@ -67,5 +68,48 @@ $red: #ff1d5d;
   }
   .pdf {
     background-color: $red;
+  }
+}
+
+.icon {
+  position: relative; // REQUIRED for tooltip
+
+  .tooltip {
+    position: absolute;
+    bottom: 140%;
+    left: 50%;
+    transform: translateX(-50%) translateY(6px);
+
+    background-color: #111;
+    color: #fff;
+    padding: 0.35rem 0.7rem;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+    font-weight: 500;
+    white-space: nowrap;
+
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  &:hover .tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px;
+    border-style: solid;
+    border-color: #111 transparent transparent transparent;
   }
 }

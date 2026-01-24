@@ -1,0 +1,191 @@
+/**
+ * @file: profile.config.ts
+ * @author: Arnav Ankush
+ * @summary: A motivated full-stack engineering student building real-world skills
+ *           with a strong focus on frontend experience and scalable systems.
+ */
+
+// --------------------------------------------------
+// 1. CORE IDENTITY
+// --------------------------------------------------
+
+const PROFILE = {
+  name: "Arnav Ankush",
+  role: "Full-Stack / Frontend Developer (Student)",
+  status: "Actively Learning & Building",
+  mindset: "Progress > Perfection",
+  availability: "Open to Internships & Junior Roles",
+};
+
+// --------------------------------------------------
+// 2. CURRENT & UPCOMING TECH STACK
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: {
+    primary: [
+      "React.js",
+      "Tailwind CSS",
+    ],
+    learningNext: [
+      "Next.js",
+      "GSAP",
+      "Three.js",
+    ],
+    focus: "Clean UI, smooth animations, macOS-style interactions",
+  },
+
+  backend: {
+    currentlyLearning: [
+      "Node.js",
+    ],
+    roadmap: [
+      "Express.js",
+      "MongoDB",
+      "Docker",
+      "AWS",
+      "Redis",
+    ],
+    focus: "APIs, scalability, and real-world backend patterns",
+  },
+
+  fundamentals: [
+    "JavaScript (ES6+)",
+    "Data Structures & Algorithms",
+    "Problem Solving",
+    "Git & GitHub",
+    "Linux Basics",
+  ],
+};
+
+// --------------------------------------------------
+// 3. LEARNING & BUILDING JOURNEY
+// --------------------------------------------------
+
+class LearningJourney {
+
+  /**
+   * CURRENT PHASE
+   * @period 2024 - Present
+   */
+  public currentFocus() {
+    const role = "Engineering Student / Portfolio Builder";
+
+    const learning = [
+      "Full-Stack Web Development",
+      "Data Structures & Algorithms",
+      "Gen-AI Fundamentals",
+      "Aptitude & Problem Solving",
+    ];
+
+    const platform =
+      "2.0 Job Ready AI Powered Cohort (Complete Web Dev + DSA + Gen-AI)";
+
+    const goals = [
+      "Build production-quality projects",
+      "Develop strong frontend engineering skills",
+      "Understand backend systems deeply",
+      "Become industry-ready for junior roles",
+    ];
+
+    return { role, learning, platform, goals };
+  }
+
+  /**
+   * PREVIOUS PATH
+   */
+  public background() {
+    return {
+      education: "BCA",
+      reason:
+        "Chose a skill-first, industry-focused learning path over traditional academics",
+      mindset: "Learning by building > learning by theory alone",
+    };
+  }
+}
+
+// --------------------------------------------------
+// 4. PROJECTS & ACHIEVEMENTS
+// --------------------------------------------------
+
+interface Project {
+  name: string;
+  status: "Planned" | "In Progress" | "Completed";
+  description: string;
+}
+
+const projects: Project[] = [
+  {
+    name: "Personal Engineering Portfolio",
+    status: "In Progress",
+    description:
+      "A macOS-inspired interactive portfolio built with React & Tailwind, focusing on UI/UX, animations, and clean architecture.",
+  },
+  {
+    name: "Full-Stack Practice Projects",
+    status: "Planned",
+    description:
+      "Backend-driven applications using Node.js, databases, and modern deployment workflows.",
+  },
+];
+
+// --------------------------------------------------
+// 5. CAREER DIRECTION
+// --------------------------------------------------
+
+const CAREER_INTENT = {
+  shortTerm: [
+    "Build a strong, production-quality portfolio",
+    "Apply for internships and junior developer roles",
+  ],
+  roleTypes: ["Internship", "Junior Developer"],
+  workMode: ["Remote", "On-site", "Hybrid"],
+  longTermVision:
+    "Work abroad as a skilled software engineer and grow into a high-impact full-stack developer",
+};
+
+// --------------------------------------------------
+// 6. PERSONAL BRANDING
+// --------------------------------------------------
+
+const BRAND = {
+  style: [
+    "Minimalist",
+    "macOS-inspired UI",
+    "Terminal / hacker aesthetics",
+    "Creative developer mindset",
+  ],
+  philosophy:
+    "Consistent improvement, clean code, and building things that actually work.",
+};
+
+// --------------------------------------------------
+// EXPORT
+// --------------------------------------------------
+
+export default new LearningJourney();
+
+/*
+----------------------------------------------------
+ TERMINAL OUTPUT
+----------------------------------------------------
+
+$ whoami
+> Arnav Ankush
+
+$ status
+> Student | Learning | Building | Improving
+
+$ skills --level
+> Frontend: Strong foundation
+> Backend: In progress
+> Mindset: Relentless
+
+$ career --intent
+> Open to internships & junior roles
+> Location: Flexible (Global aspirations)
+
+$ run future
+> Loading ambition... ██████████ 100%
+> Ready to build.
+*/

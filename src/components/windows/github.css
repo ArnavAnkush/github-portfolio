@@ -1,0 +1,95 @@
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.cards {
+  overflow: auto;
+  height: 100%;
+  padding: 1rem;
+  padding-bottom: 10rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.cards .card {
+  flex-basis: 20rem;
+  flex-grow: 1;
+  max-width: 27rem;
+  padding: 0.75rem 1rem;
+  background-color: #2c2c2c;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: fadeUp 0.4s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+.cards .card img {
+  width: 100%;
+  border-radius: 0.4rem;
+  transition: transform 0.4s ease;
+}
+.card:hover .cards .card img {
+  transform: scale(1.03);
+}
+.cards .card h1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.cards .card .desc {
+  opacity: 0.7;
+  word-spacing: 0.4rem;
+  line-height: 1.3rem;
+}
+.cards .card .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.cards .card .tags .tag {
+  background-color: #353735;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+.cards .card .tags .tag:hover {
+  background-color: rgb(73.0222222222, 75.7777777778, 73.0222222222);
+  transform: scale(1.05);
+}
+.cards .card .urls {
+  display: flex;
+  gap: 1rem;
+  margin-top: auto;
+}
+.cards .card .urls a {
+  background-color: #2166ec;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.cards .card .urls a:hover {
+  background-color: #6e00ff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(110, 0, 255, 0.4);
+}
+.cards .card .urls a:active {
+  transform: translateY(0);
+  box-shadow: none;
+}/*# sourceMappingURL=github.css.map */

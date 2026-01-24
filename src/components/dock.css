@@ -1,0 +1,92 @@
+.dock {
+  display: flex;
+  gap: 0.9rem;
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.162);
+  -webkit-backdrop-filter: blur(12px);
+          backdrop-filter: blur(12px);
+  padding: 0.7rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(5px);
+}
+.dock .icon {
+  padding: 0.65rem;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.dock .icon i {
+  font-size: 1.5rem;
+}
+.dock .icon:hover {
+  transform: scale(1.25) translateY(-25%);
+}
+.dock .icon:hover + .icon, .dock .icon:has(+ .icon:hover) {
+  transform: scale(1.1) translateY(-10%);
+}
+.dock .github,
+.dock .cli {
+  background-color: black;
+}
+.dock .note {
+  background-color: #ff9a02;
+}
+.dock .calendar {
+  background-color: #6f00ff;
+  color: #baaeff;
+}
+.dock .spotify {
+  background-color: #00d95f;
+}
+.dock .mail {
+  background-color: #2196f3;
+}
+.dock .link {
+  background: linear-gradient(135deg, #6e00ff, #c822eb);
+}
+.dock .pdf {
+  background-color: #ff1d5d;
+}
+
+.icon {
+  position: relative;
+}
+.icon .tooltip {
+  position: absolute;
+  bottom: 140%;
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  background-color: #111;
+  color: #fff;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 10;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.icon:hover .tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.icon .tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: #111 transparent transparent transparent;
+}/*# sourceMappingURL=dock.css.map */
