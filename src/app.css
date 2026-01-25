@@ -24,4 +24,6 @@ main {
   background-image: url("/wallpaper4.jpg");
   background-size: cover;
   background-position: center;
+  position: relative;
+  overflow: hidden;
 }/*# sourceMappingURL=app.css.map */

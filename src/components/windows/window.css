@@ -4,6 +4,13 @@
   overflow: hidden;
   height: 100%;
 }
+.window *::-webkit-scrollbar {
+  width: 8px;
+}
+.window *::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background-color: rgba(168, 168, 168, 0.4);
+}
 
 .nav {
   padding-inline: 0.8rem;

@@ -7,7 +7,7 @@ const Nav = () => {
     <nav>
       <div className="left">
         <div className="apple-icon">
-          <i class="ri-apple-fill"></i>
+          <i className="ri-apple-fill"></i>
         </div>
         <div className="name">
           <p>Arnav Ankush</p>
@@ -24,7 +24,7 @@ const Nav = () => {
       </div>
       <div className="right">
         <div className="wifi-icon">
-          <i class="ri-wifi-line"></i>
+          <i className="ri-wifi-line"></i>
         </div>
         <div className="nav-item">
           <DateTime />
