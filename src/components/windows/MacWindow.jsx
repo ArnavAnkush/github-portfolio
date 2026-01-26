@@ -2,12 +2,12 @@ import React from "react";
 import "./window.scss";
 import { Rnd } from "react-rnd";
 
-const MacWindow = ({ children }) => {
+const MacWindow = ({ children, width = "50vw", height = "60vh" }) => {
   return (
     <Rnd
       default={{
-        width: "40vw",
-        height: "40vh",
+        width: width,
+        height: height,
         x: 300,
         y: 200,
       }}
